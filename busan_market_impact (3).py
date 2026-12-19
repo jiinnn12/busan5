@@ -171,7 +171,7 @@ function activateFestival(){
  if(state!=='playing'||paused||reading||festivalUsed||festival)return;
  let site=sites.find(a=>gap(a,player)<a.r);
  if(!site){$('status').textContent='축제 비콘은 A 또는 B 배달 구역에서 활성화하세요.';return}
- festival={site,remaining:5};$('status').textContent=site.name+' 축제 비콘 활성화! 구역에 머무르세요.';
+ festival={site,remaining:5};$('status').textContent=site.name+' 축제 비콘 활성화! 구역에 머무르세요. 5초 기다렷!!';
 }
 function updateFestival(dt){
  if(!festival)return;
